@@ -1,0 +1,1868 @@
+
+======================================================================
+   CYBERSECURITY INCIDENT MANAGEMENT SYSTEM
+   Data Structures (SWC3684/SWC3344)
+   ======================================================================
+
+? Based on Lecture Notes:
+   • Chapter 4: Linked Lists
+   • Chapter 5: Stacks (LIFO)
+   • Chapter 6: Queues (FIFO)
+======================================================================
+
+? PHASE 1: DATA MODELING (LinkedList)
+======================================================================
+? Successfully loaded 120 incidents from 120 lines
+? Total analysts: 44
+
+=== LINKED LIST CONTENTS (Head to Tail) ===
+Total nodes: 44
+Add counter: 44
+Remove counter: 0
+
++------------+------------------+------------------------+------------+
+| Analyst ID | Name             | Expertise Area         | Incidents  |
++------------+------------------+------------------------+------------+
+| A001       | Nur Syafiqah     | Network Security       | 5          |
+| A002       | Ahmad Faiz       | Malware Analysis       | 6          |
+| A003       | Siti Aminah      | Digital Forensics      | 4          |
+| A004       | Mohd Rizal       | SIEM Monitoring        | 4          |
+| A005       | Lim Wei Jie      | Network Security       | 5          |
+| A006       | Sarah Tan        | Malware Analysis       | 4          |
+| A007       | Muhammad Ali     | Network Security       | 4          |
+| A008       | Farah Aina       | SIEM Monitoring        | 4          |
+| A009       | Kevin Lim        | Digital Forensics      | 4          |
+| A010       | Nurul Izzah      | Malware Analysis       | 4          |
+| A011       | Hafiz Jamal      | Network Security       | 4          |
+| A012       | Linda Tan        | Malware Analysis       | 4          |
+| A013       | Amirul Hakim     | Network Security       | 3          |
+| A014       | Noraini Ahmad    | SIEM Monitoring        | 3          |
+| A015       | Tan Wei Ming     | Digital Forensics      | 2          |
+| A016       | Siti Hajar       | Malware Analysis       | 3          |
+| A017       | Razak Ahmad      | Network Security       | 3          |
+| A018       | Fatin Liyana     | SIEM Monitoring        | 2          |
+| A019       | Ismail Bin Yusof | Digital Forensics      | 2          |
+| A020       | Nadia Zulkifli   | Malware Analysis       | 3          |
+| A021       | Syed Ahmad       | Network Security       | 2          |
+| A022       | Munirah Hassan   | SIEM Monitoring        | 2          |
+| A023       | Lee Chong Wei    | Digital Forensics      | 2          |
+| A024       | Aina Mardiah     | Malware Analysis       | 2          |
+| A025       | Khairul Anwar    | Network Security       | 2          |
+| A026       | Zaiton Ibrahim   | SIEM Monitoring        | 2          |
+| A027       | Vinod Kumar      | Digital Forensics      | 2          |
+| A028       | Suzana Omar      | Malware Analysis       | 2          |
+| A029       | Azman Hashim     | Network Security       | 2          |
+| A030       | Nurul Ain        | SIEM Monitoring        | 2          |
+| A031       | Farid Nazri      | Digital Forensics      | 2          |
+| A032       | Salina Ahmad     | Malware Analysis       | 2          |
+| A033       | Rizuan Manap     | Network Security       | 2          |
+| A034       | Julia Ramli      | SIEM Monitoring        | 2          |
+| A035       | Azhar Ibrahim    | Digital Forensics      | 2          |
+| A036       | Mastura Jamil    | Malware Analysis       | 2          |
+| A037       | Hairul Nizam     | Network Security       | 2          |
+| A038       | Norazlina Ahmad  | SIEM Monitoring        | 2          |
+| A039       | Kamal Azman      | Digital Forensics      | 2          |
+| A040       | Fadhilah Salleh  | Malware Analysis       | 2          |
+| A041       | Raja Hamzah      | Network Security       | 2          |
+| A042       | Zarina Mahmud    | SIEM Monitoring        | 2          |
+| A043       | Shahrul Nizam    | Digital Forensics      | 2          |
+| A044       | Nabila Ishak     | Malware Analysis       | 1          |
++------------+------------------+------------------------+------------+
+
+Tail points to: Nabila Ishak
+
+? DETAILED ANALYST INFORMATION
+======================================================================
+
++--------------------------------------------------+
+Analyst ID    : A001
+Name          : Nur Syafiqah
+Expertise     : Network Security
+Incidents     : 5
+Total Cost    : RM88000.0
++--------------------------------------------------+
+
+  Incidents handled by Nur Syafiqah:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC001     | Phishing        | 3      | 2026-01-10   | 4        | RM15000.00   |
+  | INC002     | DDoS            | 4      | 2026-01-12   | 6        | RM25000.00   |
+  | INC003     | Malware         | 3      | 2026-01-15   | 5        | RM18000.00   |
+  | INC004     | Phishing        | 2      | 2026-01-18   | 3        | RM8000.00    |
+  | INC005     | DDoS            | 3      | 2026-01-20   | 4        | RM22000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A002
+Name          : Ahmad Faiz
+Expertise     : Malware Analysis
+Incidents     : 6
+Total Cost    : RM185000.0
++--------------------------------------------------+
+
+  Incidents handled by Ahmad Faiz:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC006     | Ransomware      | 5      | 2026-01-11   | 8        | RM50000.00   |
+  | INC007     | Trojan          | 3      | 2026-01-14   | 5        | RM18000.00   |
+  | INC008     | Malware         | 4      | 2026-01-16   | 6        | RM27000.00   |
+  | INC009     | Ransomware      | 5      | 2026-01-19   | 9        | RM55000.00   |
+  | INC010     | Trojan          | 3      | 2026-01-22   | 4        | RM16000.00   |
+  | INC011     | Malware         | 3      | 2026-01-25   | 5        | RM19000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A003
+Name          : Siti Aminah
+Expertise     : Digital Forensics
+Incidents     : 4
+Total Cost    : RM185000.0
++--------------------------------------------------+
+
+  Incidents handled by Siti Aminah:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC012     | Data Breach     | 4      | 2026-01-12   | 10       | RM75000.00   |
+  | INC013     | Phishing        | 2      | 2026-01-15   | 2        | RM5000.00    |
+  | INC014     | Data Breach     | 5      | 2026-01-18   | 12       | RM90000.00   |
+  | INC015     | Malware         | 3      | 2026-01-21   | 5        | RM15000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A004
+Name          : Mohd Rizal
+Expertise     : SIEM Monitoring
+Incidents     : 4
+Total Cost    : RM69000.0
++--------------------------------------------------+
+
+  Incidents handled by Mohd Rizal:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC016     | DDoS            | 3      | 2026-01-14   | 5        | RM22000.00   |
+  | INC017     | Phishing        | 2      | 2026-01-17   | 3        | RM7000.00    |
+  | INC018     | DDoS            | 4      | 2026-01-20   | 6        | RM28000.00   |
+  | INC019     | Malware         | 3      | 2026-01-23   | 4        | RM12000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A005
+Name          : Lim Wei Jie
+Expertise     : Network Security
+Incidents     : 5
+Total Cost    : RM100000.0
++--------------------------------------------------+
+
+  Incidents handled by Lim Wei Jie:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC020     | Malware         | 4      | 2026-01-15   | 6        | RM28000.00   |
+  | INC021     | Phishing        | 2      | 2026-01-17   | 3        | RM8000.00    |
+  | INC022     | DDoS            | 3      | 2026-01-19   | 4        | RM15000.00   |
+  | INC023     | Ransomware      | 4      | 2026-01-22   | 7        | RM35000.00   |
+  | INC024     | Trojan          | 3      | 2026-01-25   | 5        | RM14000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A006
+Name          : Sarah Tan
+Expertise     : Malware Analysis
+Incidents     : 4
+Total Cost    : RM224000.0
++--------------------------------------------------+
+
+  Incidents handled by Sarah Tan:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC025     | Ransomware      | 5      | 2026-01-16   | 12       | RM95000.00   |
+  | INC026     | Trojan          | 3      | 2026-01-19   | 4        | RM16000.00   |
+  | INC027     | Malware         | 4      | 2026-01-22   | 6        | RM25000.00   |
+  | INC028     | Ransomware      | 5      | 2026-01-25   | 10       | RM88000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A007
+Name          : Muhammad Ali
+Expertise     : Network Security
+Incidents     : 4
+Total Cost    : RM44000.0
++--------------------------------------------------+
+
+  Incidents handled by Muhammad Ali:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC029     | Phishing        | 2      | 2026-01-17   | 3        | RM7000.00    |
+  | INC030     | DDoS            | 3      | 2026-01-19   | 5        | RM18000.00   |
+  | INC031     | Malware         | 3      | 2026-01-22   | 4        | RM13000.00   |
+  | INC032     | Phishing        | 2      | 2026-01-25   | 2        | RM6000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A008
+Name          : Farah Aina
+Expertise     : SIEM Monitoring
+Incidents     : 4
+Total Cost    : RM81000.0
++--------------------------------------------------+
+
+  Incidents handled by Farah Aina:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC033     | Data Breach     | 4      | 2026-01-18   | 8        | RM45000.00   |
+  | INC034     | Malware         | 3      | 2026-01-20   | 4        | RM12000.00   |
+  | INC035     | DDoS            | 3      | 2026-01-23   | 5        | RM19000.00   |
+  | INC036     | Phishing        | 2      | 2026-01-26   | 2        | RM5000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A009
+Name          : Kevin Lim
+Expertise     : Digital Forensics
+Incidents     : 4
+Total Cost    : RM163000.0
++--------------------------------------------------+
+
+  Incidents handled by Kevin Lim:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC037     | Ransomware      | 5      | 2026-01-17   | 12       | RM85000.00   |
+  | INC038     | Phishing        | 2      | 2026-01-19   | 2        | RM4000.00    |
+  | INC039     | Data Breach     | 4      | 2026-01-22   | 9        | RM60000.00   |
+  | INC040     | Malware         | 3      | 2026-01-25   | 5        | RM14000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A010
+Name          : Nurul Izzah
+Expertise     : Malware Analysis
+Incidents     : 4
+Total Cost    : RM82000.0
++--------------------------------------------------+
+
+  Incidents handled by Nurul Izzah:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC041     | Trojan          | 3      | 2026-01-18   | 5        | RM14000.00   |
+  | INC042     | Ransomware      | 4      | 2026-01-20   | 8        | RM32000.00   |
+  | INC043     | Malware         | 3      | 2026-01-23   | 4        | RM15000.00   |
+  | INC044     | Trojan          | 4      | 2026-01-26   | 6        | RM21000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A011
+Name          : Hafiz Jamal
+Expertise     : Network Security
+Incidents     : 4
+Total Cost    : RM64000.0
++--------------------------------------------------+
+
+  Incidents handled by Hafiz Jamal:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC045     | DDoS            | 3      | 2026-01-19   | 4        | RM19000.00   |
+  | INC046     | Phishing        | 2      | 2026-01-21   | 2        | RM6000.00    |
+  | INC047     | Malware         | 3      | 2026-01-24   | 5        | RM14000.00   |
+  | INC048     | DDoS            | 4      | 2026-01-27   | 6        | RM25000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A012
+Name          : Linda Tan
+Expertise     : Malware Analysis
+Incidents     : 4
+Total Cost    : RM212000.0
++--------------------------------------------------+
+
+  Incidents handled by Linda Tan:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC049     | Ransomware      | 5      | 2026-01-18   | 10       | RM88000.00   |
+  | INC050     | Trojan          | 3      | 2026-01-20   | 5        | RM15000.00   |
+  | INC051     | Malware         | 4      | 2026-01-22   | 6        | RM27000.00   |
+  | INC052     | Ransomware      | 5      | 2026-01-25   | 9        | RM82000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A013
+Name          : Amirul Hakim
+Expertise     : Network Security
+Incidents     : 3
+Total Cost    : RM36000.0
++--------------------------------------------------+
+
+  Incidents handled by Amirul Hakim:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC053     | Phishing        | 2      | 2026-01-19   | 3        | RM7000.00    |
+  | INC054     | DDoS            | 3      | 2026-01-21   | 4        | RM16000.00   |
+  | INC055     | Malware         | 3      | 2026-01-24   | 5        | RM13000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A014
+Name          : Noraini Ahmad
+Expertise     : SIEM Monitoring
+Incidents     : 3
+Total Cost    : RM64000.0
++--------------------------------------------------+
+
+  Incidents handled by Noraini Ahmad:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC056     | Data Breach     | 4      | 2026-01-18   | 8        | RM42000.00   |
+  | INC057     | Phishing        | 2      | 2026-01-21   | 2        | RM5000.00    |
+  | INC058     | DDoS            | 3      | 2026-01-24   | 5        | RM17000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A015
+Name          : Tan Wei Ming
+Expertise     : Digital Forensics
+Incidents     : 2
+Total Cost    : RM149000.0
++--------------------------------------------------+
+
+  Incidents handled by Tan Wei Ming:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC059     | Ransomware      | 5      | 2026-01-17   | 11       | RM86000.00   |
+  | INC060     | Data Breach     | 4      | 2026-01-20   | 9        | RM63000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A016
+Name          : Siti Hajar
+Expertise     : Malware Analysis
+Incidents     : 3
+Total Cost    : RM132000.0
++--------------------------------------------------+
+
+  Incidents handled by Siti Hajar:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC061     | Trojan          | 3      | 2026-01-18   | 4        | RM15000.00   |
+  | INC062     | Malware         | 4      | 2026-01-21   | 6        | RM26000.00   |
+  | INC063     | Ransomware      | 5      | 2026-01-24   | 10       | RM91000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A017
+Name          : Razak Ahmad
+Expertise     : Network Security
+Incidents     : 3
+Total Cost    : RM35000.0
++--------------------------------------------------+
+
+  Incidents handled by Razak Ahmad:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC064     | Phishing        | 2      | 2026-01-19   | 2        | RM6000.00    |
+  | INC065     | DDoS            | 3      | 2026-01-22   | 5        | RM17000.00   |
+  | INC066     | Malware         | 3      | 2026-01-25   | 4        | RM12000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A018
+Name          : Fatin Liyana
+Expertise     : SIEM Monitoring
+Incidents     : 2
+Total Cost    : RM30000.0
++--------------------------------------------------+
+
+  Incidents handled by Fatin Liyana:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC067     | DDoS            | 4      | 2026-01-18   | 6        | RM24000.00   |
+  | INC068     | Phishing        | 2      | 2026-01-21   | 3        | RM6000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A019
+Name          : Ismail Bin Yusof
+Expertise     : Digital Forensics
+Incidents     : 2
+Total Cost    : RM143000.0
++--------------------------------------------------+
+
+  Incidents handled by Ismail Bin Yusof:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC069     | Data Breach     | 5      | 2026-01-17   | 12       | RM95000.00   |
+  | INC070     | Ransomware      | 4      | 2026-01-20   | 8        | RM48000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A020
+Name          : Nadia Zulkifli
+Expertise     : Malware Analysis
+Incidents     : 3
+Total Cost    : RM116000.0
++--------------------------------------------------+
+
+  Incidents handled by Nadia Zulkifli:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC071     | Trojan          | 3      | 2026-01-18   | 5        | RM14000.00   |
+  | INC072     | Malware         | 3      | 2026-01-21   | 4        | RM13000.00   |
+  | INC073     | Ransomware      | 5      | 2026-01-24   | 11       | RM89000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A021
+Name          : Syed Ahmad
+Expertise     : Network Security
+Incidents     : 2
+Total Cost    : RM25000.0
++--------------------------------------------------+
+
+  Incidents handled by Syed Ahmad:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC074     | Phishing        | 2      | 2026-01-19   | 3        | RM7000.00    |
+  | INC075     | DDoS            | 3      | 2026-01-22   | 5        | RM18000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A022
+Name          : Munirah Hassan
+Expertise     : SIEM Monitoring
+Incidents     : 2
+Total Cost    : RM55000.0
++--------------------------------------------------+
+
+  Incidents handled by Munirah Hassan:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC076     | Data Breach     | 4      | 2026-01-18   | 8        | RM43000.00   |
+  | INC077     | Malware         | 3      | 2026-01-21   | 4        | RM12000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A023
+Name          : Lee Chong Wei
+Expertise     : Digital Forensics
+Incidents     : 2
+Total Cost    : RM91000.0
++--------------------------------------------------+
+
+  Incidents handled by Lee Chong Wei:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC078     | Ransomware      | 5      | 2026-01-17   | 10       | RM87000.00   |
+  | INC079     | Phishing        | 2      | 2026-01-20   | 2        | RM4000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A024
+Name          : Aina Mardiah
+Expertise     : Malware Analysis
+Incidents     : 2
+Total Cost    : RM41000.0
++--------------------------------------------------+
+
+  Incidents handled by Aina Mardiah:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC080     | Trojan          | 3      | 2026-01-18   | 5        | RM15000.00   |
+  | INC081     | Malware         | 4      | 2026-01-21   | 6        | RM26000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A025
+Name          : Khairul Anwar
+Expertise     : Network Security
+Incidents     : 2
+Total Cost    : RM22000.0
++--------------------------------------------------+
+
+  Incidents handled by Khairul Anwar:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC082     | DDoS            | 3      | 2026-01-19   | 4        | RM16000.00   |
+  | INC083     | Phishing        | 2      | 2026-01-22   | 3        | RM6000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A026
+Name          : Zaiton Ibrahim
+Expertise     : SIEM Monitoring
+Incidents     : 2
+Total Cost    : RM64000.0
++--------------------------------------------------+
+
+  Incidents handled by Zaiton Ibrahim:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC084     | Data Breach     | 4      | 2026-01-18   | 9        | RM46000.00   |
+  | INC085     | DDoS            | 3      | 2026-01-21   | 5        | RM18000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A027
+Name          : Vinod Kumar
+Expertise     : Digital Forensics
+Incidents     : 2
+Total Cost    : RM142000.0
++--------------------------------------------------+
+
+  Incidents handled by Vinod Kumar:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC086     | Ransomware      | 5      | 2026-01-17   | 12       | RM90000.00   |
+  | INC087     | Data Breach     | 4      | 2026-01-20   | 8        | RM52000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A028
+Name          : Suzana Omar
+Expertise     : Malware Analysis
+Incidents     : 2
+Total Cost    : RM29000.0
++--------------------------------------------------+
+
+  Incidents handled by Suzana Omar:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC088     | Trojan          | 3      | 2026-01-18   | 4        | RM13000.00   |
+  | INC089     | Malware         | 3      | 2026-01-21   | 5        | RM16000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A029
+Name          : Azman Hashim
+Expertise     : Network Security
+Incidents     : 2
+Total Cost    : RM22000.0
++--------------------------------------------------+
+
+  Incidents handled by Azman Hashim:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC090     | Phishing        | 2      | 2026-01-19   | 2        | RM5000.00    |
+  | INC091     | DDoS            | 3      | 2026-01-22   | 5        | RM17000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A030
+Name          : Nurul Ain
+Expertise     : SIEM Monitoring
+Incidents     : 2
+Total Cost    : RM16000.0
++--------------------------------------------------+
+
+  Incidents handled by Nurul Ain:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC092     | Malware         | 3      | 2026-01-18   | 4        | RM11000.00   |
+  | INC093     | Phishing        | 2      | 2026-01-21   | 2        | RM5000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A031
+Name          : Farid Nazri
+Expertise     : Digital Forensics
+Incidents     : 2
+Total Cost    : RM144000.0
++--------------------------------------------------+
+
+  Incidents handled by Farid Nazri:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC094     | Data Breach     | 4      | 2026-01-17   | 9        | RM58000.00   |
+  | INC095     | Ransomware      | 5      | 2026-01-20   | 11       | RM86000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A032
+Name          : Salina Ahmad
+Expertise     : Malware Analysis
+Incidents     : 2
+Total Cost    : RM39000.0
++--------------------------------------------------+
+
+  Incidents handled by Salina Ahmad:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC096     | Trojan          | 3      | 2026-01-18   | 5        | RM14000.00   |
+  | INC097     | Malware         | 4      | 2026-01-21   | 6        | RM25000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A033
+Name          : Rizuan Manap
+Expertise     : Network Security
+Incidents     : 2
+Total Cost    : RM21000.0
++--------------------------------------------------+
+
+  Incidents handled by Rizuan Manap:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC098     | DDoS            | 3      | 2026-01-19   | 4        | RM15000.00   |
+  | INC099     | Phishing        | 2      | 2026-01-22   | 2        | RM6000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A034
+Name          : Julia Ramli
+Expertise     : SIEM Monitoring
+Incidents     : 2
+Total Cost    : RM60000.0
++--------------------------------------------------+
+
+  Incidents handled by Julia Ramli:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC100     | Data Breach     | 4      | 2026-01-18   | 8        | RM44000.00   |
+  | INC101     | DDoS            | 3      | 2026-01-21   | 5        | RM16000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A035
+Name          : Azhar Ibrahim
+Expertise     : Digital Forensics
+Incidents     : 2
+Total Cost    : RM133000.0
++--------------------------------------------------+
+
+  Incidents handled by Azhar Ibrahim:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC102     | Ransomware      | 5      | 2026-01-17   | 10       | RM85000.00   |
+  | INC103     | Data Breach     | 4      | 2026-01-20   | 8        | RM48000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A036
+Name          : Mastura Jamil
+Expertise     : Malware Analysis
+Incidents     : 2
+Total Cost    : RM27000.0
++--------------------------------------------------+
+
+  Incidents handled by Mastura Jamil:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC104     | Trojan          | 3      | 2026-01-18   | 4        | RM12000.00   |
+  | INC105     | Malware         | 3      | 2026-01-21   | 5        | RM15000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A037
+Name          : Hairul Nizam
+Expertise     : Network Security
+Incidents     : 2
+Total Cost    : RM24000.0
++--------------------------------------------------+
+
+  Incidents handled by Hairul Nizam:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC106     | Phishing        | 2      | 2026-01-19   | 3        | RM7000.00    |
+  | INC107     | DDoS            | 3      | 2026-01-22   | 5        | RM17000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A038
+Name          : Norazlina Ahmad
+Expertise     : SIEM Monitoring
+Incidents     : 2
+Total Cost    : RM36000.0
++--------------------------------------------------+
+
+  Incidents handled by Norazlina Ahmad:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC108     | Malware         | 3      | 2026-01-18   | 4        | RM12000.00   |
+  | INC109     | DDoS            | 4      | 2026-01-21   | 6        | RM24000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A039
+Name          : Kamal Azman
+Expertise     : Digital Forensics
+Incidents     : 2
+Total Cost    : RM92000.0
++--------------------------------------------------+
+
+  Incidents handled by Kamal Azman:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC110     | Ransomware      | 5      | 2026-01-17   | 11       | RM88000.00   |
+  | INC111     | Phishing        | 2      | 2026-01-20   | 2        | RM4000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A040
+Name          : Fadhilah Salleh
+Expertise     : Malware Analysis
+Incidents     : 2
+Total Cost    : RM40000.0
++--------------------------------------------------+
+
+  Incidents handled by Fadhilah Salleh:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC112     | Trojan          | 3      | 2026-01-18   | 5        | RM14000.00   |
+  | INC113     | Malware         | 4      | 2026-01-21   | 6        | RM26000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A041
+Name          : Raja Hamzah
+Expertise     : Network Security
+Incidents     : 2
+Total Cost    : RM21000.0
++--------------------------------------------------+
+
+  Incidents handled by Raja Hamzah:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC114     | DDoS            | 3      | 2026-01-19   | 4        | RM15000.00   |
+  | INC115     | Phishing        | 2      | 2026-01-22   | 3        | RM6000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A042
+Name          : Zarina Mahmud
+Expertise     : SIEM Monitoring
+Incidents     : 2
+Total Cost    : RM55000.0
++--------------------------------------------------+
+
+  Incidents handled by Zarina Mahmud:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC116     | Data Breach     | 4      | 2026-01-18   | 8        | RM42000.00   |
+  | INC117     | Malware         | 3      | 2026-01-21   | 4        | RM13000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A043
+Name          : Shahrul Nizam
+Expertise     : Digital Forensics
+Incidents     : 2
+Total Cost    : RM145000.0
++--------------------------------------------------+
+
+  Incidents handled by Shahrul Nizam:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC118     | Ransomware      | 5      | 2026-01-17   | 12       | RM91000.00   |
+  | INC119     | Data Breach     | 4      | 2026-01-20   | 9        | RM54000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
++--------------------------------------------------+
+Analyst ID    : A044
+Name          : Nabila Ishak
+Expertise     : Malware Analysis
+Incidents     : 1
+Total Cost    : RM15000.0
++--------------------------------------------------+
+
+  Incidents handled by Nabila Ishak:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC120     | Trojan          | 3      | 2026-01-18   | 5        | RM15000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+
+Press Enter to continue...
+
+? PHASE 2: INCIDENT ROUTING (Queues - FIFO)
+======================================================================
+
+Assigning analysts based on incident count:
+• ?3 incidents ? Alternate between Queue 1 & Queue 2
+• >3 incidents ? Queue 3 (Critical Response Team)
+--------------------------------------------------
+Analyst: Nur Syafiqah    | Incidents: 5 | ? QUEUE 3 (Critical)
+Analyst: Ahmad Faiz      | Incidents: 6 | ? QUEUE 3 (Critical)
+Analyst: Siti Aminah     | Incidents: 4 | ? QUEUE 3 (Critical)
+Analyst: Mohd Rizal      | Incidents: 4 | ? QUEUE 3 (Critical)
+Analyst: Lim Wei Jie     | Incidents: 5 | ? QUEUE 3 (Critical)
+Analyst: Sarah Tan       | Incidents: 4 | ? QUEUE 3 (Critical)
+Analyst: Muhammad Ali    | Incidents: 4 | ? QUEUE 3 (Critical)
+Analyst: Farah Aina      | Incidents: 4 | ? QUEUE 3 (Critical)
+Analyst: Kevin Lim       | Incidents: 4 | ? QUEUE 3 (Critical)
+Analyst: Nurul Izzah     | Incidents: 4 | ? QUEUE 3 (Critical)
+Analyst: Hafiz Jamal     | Incidents: 4 | ? QUEUE 3 (Critical)
+Analyst: Linda Tan       | Incidents: 4 | ? QUEUE 3 (Critical)
+Analyst: Amirul Hakim    | Incidents: 3 | ? QUEUE 1 (Internal Security)
+Analyst: Noraini Ahmad   | Incidents: 3 | ? QUEUE 2 (External Threat)
+Analyst: Tan Wei Ming    | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Siti Hajar      | Incidents: 3 | ? QUEUE 2 (External Threat)
+Analyst: Razak Ahmad     | Incidents: 3 | ? QUEUE 1 (Internal Security)
+Analyst: Fatin Liyana    | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Ismail Bin Yusof | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Nadia Zulkifli  | Incidents: 3 | ? QUEUE 2 (External Threat)
+Analyst: Syed Ahmad      | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Munirah Hassan  | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Lee Chong Wei   | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Aina Mardiah    | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Khairul Anwar   | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Zaiton Ibrahim  | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Vinod Kumar     | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Suzana Omar     | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Azman Hashim    | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Nurul Ain       | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Farid Nazri     | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Salina Ahmad    | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Rizuan Manap    | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Julia Ramli     | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Azhar Ibrahim   | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Mastura Jamil   | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Hairul Nizam    | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Norazlina Ahmad | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Kamal Azman     | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Fadhilah Salleh | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Raja Hamzah     | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Zarina Mahmud   | Incidents: 2 | ? QUEUE 2 (External Threat)
+Analyst: Shahrul Nizam   | Incidents: 2 | ? QUEUE 1 (Internal Security)
+Analyst: Nabila Ishak    | Incidents: 1 | ? QUEUE 2 (External Threat)
+
+? QUEUE STATUS AFTER ASSIGNMENT:
+
+QUEUE 1: Internal Security Incidents
+Size: 16 | Enqueues: 16 | Dequeues: 0
++------------+------------------+------------------------+------------+
+| Analyst ID | Name             | Expertise Area         | Incidents  |
++------------+------------------+------------------------+------------+
+| A013       | Amirul Hakim     | Network Security       | 3          |
+| A015       | Tan Wei Ming     | Digital Forensics      | 2          |
+| A017       | Razak Ahmad      | Network Security       | 3          |
+| A019       | Ismail Bin Yusof | Digital Forensics      | 2          |
+| A021       | Syed Ahmad       | Network Security       | 2          |
+| A023       | Lee Chong Wei    | Digital Forensics      | 2          |
+| A025       | Khairul Anwar    | Network Security       | 2          |
+| A027       | Vinod Kumar      | Digital Forensics      | 2          |
+| A029       | Azman Hashim     | Network Security       | 2          |
+| A031       | Farid Nazri      | Digital Forensics      | 2          |
+| A033       | Rizuan Manap     | Network Security       | 2          |
+| A035       | Azhar Ibrahim    | Digital Forensics      | 2          |
+| A037       | Hairul Nizam     | Network Security       | 2          |
+| A039       | Kamal Azman      | Digital Forensics      | 2          |
+| A041       | Raja Hamzah      | Network Security       | 2          |
+| A043       | Shahrul Nizam    | Digital Forensics      | 2          |
++------------+------------------+------------------------+------------+
+FRONT: Amirul Hakim
+REAR : Shahrul Nizam
+
+QUEUE 2: External Threat Incidents
+Size: 16 | Enqueues: 16 | Dequeues: 0
++------------+------------------+------------------------+------------+
+| Analyst ID | Name             | Expertise Area         | Incidents  |
++------------+------------------+------------------------+------------+
+| A014       | Noraini Ahmad    | SIEM Monitoring        | 3          |
+| A016       | Siti Hajar       | Malware Analysis       | 3          |
+| A018       | Fatin Liyana     | SIEM Monitoring        | 2          |
+| A020       | Nadia Zulkifli   | Malware Analysis       | 3          |
+| A022       | Munirah Hassan   | SIEM Monitoring        | 2          |
+| A024       | Aina Mardiah     | Malware Analysis       | 2          |
+| A026       | Zaiton Ibrahim   | SIEM Monitoring        | 2          |
+| A028       | Suzana Omar      | Malware Analysis       | 2          |
+| A030       | Nurul Ain        | SIEM Monitoring        | 2          |
+| A032       | Salina Ahmad     | Malware Analysis       | 2          |
+| A034       | Julia Ramli      | SIEM Monitoring        | 2          |
+| A036       | Mastura Jamil    | Malware Analysis       | 2          |
+| A038       | Norazlina Ahmad  | SIEM Monitoring        | 2          |
+| A040       | Fadhilah Salleh  | Malware Analysis       | 2          |
+| A042       | Zarina Mahmud    | SIEM Monitoring        | 2          |
+| A044       | Nabila Ishak     | Malware Analysis       | 1          |
++------------+------------------+------------------------+------------+
+FRONT: Noraini Ahmad
+REAR : Nabila Ishak
+
+QUEUE 3: Critical Incident Response Team
+Size: 12 | Enqueues: 12 | Dequeues: 0
++------------+------------------+------------------------+------------+
+| Analyst ID | Name             | Expertise Area         | Incidents  |
++------------+------------------+------------------------+------------+
+| A001       | Nur Syafiqah     | Network Security       | 5          |
+| A002       | Ahmad Faiz       | Malware Analysis       | 6          |
+| A003       | Siti Aminah      | Digital Forensics      | 4          |
+| A004       | Mohd Rizal       | SIEM Monitoring        | 4          |
+| A005       | Lim Wei Jie      | Network Security       | 5          |
+| A006       | Sarah Tan        | Malware Analysis       | 4          |
+| A007       | Muhammad Ali     | Network Security       | 4          |
+| A008       | Farah Aina       | SIEM Monitoring        | 4          |
+| A009       | Kevin Lim        | Digital Forensics      | 4          |
+| A010       | Nurul Izzah      | Malware Analysis       | 4          |
+| A011       | Hafiz Jamal      | Network Security       | 4          |
+| A012       | Linda Tan        | Malware Analysis       | 4          |
++------------+------------------+------------------------+------------+
+FRONT: Nur Syafiqah
+REAR : Linda Tan
+
+? COUNTERS (as requested):
+   Counter 1 (Internal Queue Enqueues): 16
+   Counter 2 (External Queue Enqueues): 16
+   Counter 3 (Critical Queue Enqueues): 12
+
+Press Enter to continue...
+
+? PHASE 3: INCIDENT RESOLUTION (Stack - LIFO)
+======================================================================
+
+Processing in batches of 5 from each queue:
+• First 5 from Internal Queue
+• Then 5 from External Queue
+• Then 5 from Critical Queue
+• Repeat until all queues empty
+--------------------------------------------------
+
+? BATCH #1
+  ========================================
+
+  Processing batch 1 from QUEUE 1: Internal Security Incidents
+  --------------------------------------------------
+    1. Amirul Hakim (3 incidents) - Resolving...
+    2. Tan Wei Ming (2 incidents) - Resolving...
+    3. Razak Ahmad (3 incidents) - Resolving...
+    4. Ismail Bin Yusof (2 incidents) - Resolving...
+    5. Syed Ahmad (2 incidents) - Resolving...
+  ? 5 analysts processed and pushed to stack
+
+  Processing batch 1 from QUEUE 2: External Threat Incidents
+  --------------------------------------------------
+    1. Noraini Ahmad (3 incidents) - Resolving...
+    2. Siti Hajar (3 incidents) - Resolving...
+    3. Fatin Liyana (2 incidents) - Resolving...
+    4. Nadia Zulkifli (3 incidents) - Resolving...
+    5. Munirah Hassan (2 incidents) - Resolving...
+  ? 5 analysts processed and pushed to stack
+
+  Processing batch 1 from QUEUE 3: Critical Incident Response Team
+  --------------------------------------------------
+    1. Nur Syafiqah (5 incidents) - Resolving...
+    2. Ahmad Faiz (6 incidents) - Resolving...
+    3. Siti Aminah (4 incidents) - Resolving...
+    4. Mohd Rizal (4 incidents) - Resolving...
+    5. Lim Wei Jie (5 incidents) - Resolving...
+  ? 5 analysts processed and pushed to stack
+
+  ? Stack after batch 1:
+     Size: 15 | Pushes: 15
+
+? BATCH #2
+  ========================================
+
+  Processing batch 2 from QUEUE 1: Internal Security Incidents
+  --------------------------------------------------
+    1. Lee Chong Wei (2 incidents) - Resolving...
+    2. Khairul Anwar (2 incidents) - Resolving...
+    3. Vinod Kumar (2 incidents) - Resolving...
+    4. Azman Hashim (2 incidents) - Resolving...
+    5. Farid Nazri (2 incidents) - Resolving...
+  ? 5 analysts processed and pushed to stack
+
+  Processing batch 2 from QUEUE 2: External Threat Incidents
+  --------------------------------------------------
+    1. Aina Mardiah (2 incidents) - Resolving...
+    2. Zaiton Ibrahim (2 incidents) - Resolving...
+    3. Suzana Omar (2 incidents) - Resolving...
+    4. Nurul Ain (2 incidents) - Resolving...
+    5. Salina Ahmad (2 incidents) - Resolving...
+  ? 5 analysts processed and pushed to stack
+
+  Processing batch 2 from QUEUE 3: Critical Incident Response Team
+  --------------------------------------------------
+    1. Sarah Tan (4 incidents) - Resolving...
+    2. Muhammad Ali (4 incidents) - Resolving...
+    3. Farah Aina (4 incidents) - Resolving...
+    4. Kevin Lim (4 incidents) - Resolving...
+    5. Nurul Izzah (4 incidents) - Resolving...
+  ? 5 analysts processed and pushed to stack
+
+  ? Stack after batch 2:
+     Size: 30 | Pushes: 30
+
+? BATCH #3
+  ========================================
+
+  Processing batch 3 from QUEUE 1: Internal Security Incidents
+  --------------------------------------------------
+    1. Rizuan Manap (2 incidents) - Resolving...
+    2. Azhar Ibrahim (2 incidents) - Resolving...
+    3. Hairul Nizam (2 incidents) - Resolving...
+    4. Kamal Azman (2 incidents) - Resolving...
+    5. Raja Hamzah (2 incidents) - Resolving...
+  ? 5 analysts processed and pushed to stack
+
+  Processing batch 3 from QUEUE 2: External Threat Incidents
+  --------------------------------------------------
+    1. Julia Ramli (2 incidents) - Resolving...
+    2. Mastura Jamil (2 incidents) - Resolving...
+    3. Norazlina Ahmad (2 incidents) - Resolving...
+    4. Fadhilah Salleh (2 incidents) - Resolving...
+    5. Zarina Mahmud (2 incidents) - Resolving...
+  ? 5 analysts processed and pushed to stack
+
+  Processing batch 3 from QUEUE 3: Critical Incident Response Team
+  --------------------------------------------------
+    1. Hafiz Jamal (4 incidents) - Resolving...
+    2. Linda Tan (4 incidents) - Resolving...
+  ? 2 analysts processed and pushed to stack
+
+  ? Stack after batch 3:
+     Size: 42 | Pushes: 42
+
+? BATCH #4
+  ========================================
+
+  Processing batch 4 from QUEUE 1: Internal Security Incidents
+  --------------------------------------------------
+    1. Shahrul Nizam (2 incidents) - Resolving...
+  ? 1 analysts processed and pushed to stack
+
+  Processing batch 4 from QUEUE 2: External Threat Incidents
+  --------------------------------------------------
+    1. Nabila Ishak (1 incidents) - Resolving...
+  ? 1 analysts processed and pushed to stack
+
+  Processing batch 4 from QUEUE 3: Critical Incident Response Team
+  --------------------------------------------------
+  ? 0 analysts processed and pushed to stack
+
+  ? Stack after batch 4:
+     Size: 44 | Pushes: 44
+
+? All incidents processed!
+   Total resolved: 44
+
+=== RESOLVED INCIDENTS STACK (LIFO) ===
+Size: 44 | Pushes: 44 | Pops: 0
+
+TOP ? Bottom
++------------+------------------+------------------------+----------------+
+| Analyst ID | Name             | Expertise Area         | Total Cost(RM) |
++------------+------------------+------------------------+----------------+
+? TOP | A044       | Nabila Ishak     | Malware Analysis       | RM15000.00     |
+      | A043       | Shahrul Nizam    | Digital Forensics      | RM145000.00    |
+      | A012       | Linda Tan        | Malware Analysis       | RM212000.00    |
+      | A011       | Hafiz Jamal      | Network Security       | RM64000.00     |
+      | A042       | Zarina Mahmud    | SIEM Monitoring        | RM55000.00     |
+      | A040       | Fadhilah Salleh  | Malware Analysis       | RM40000.00     |
+      | A038       | Norazlina Ahmad  | SIEM Monitoring        | RM36000.00     |
+      | A036       | Mastura Jamil    | Malware Analysis       | RM27000.00     |
+      | A034       | Julia Ramli      | SIEM Monitoring        | RM60000.00     |
+      | A041       | Raja Hamzah      | Network Security       | RM21000.00     |
+      | A039       | Kamal Azman      | Digital Forensics      | RM92000.00     |
+      | A037       | Hairul Nizam     | Network Security       | RM24000.00     |
+      | A035       | Azhar Ibrahim    | Digital Forensics      | RM133000.00    |
+      | A033       | Rizuan Manap     | Network Security       | RM21000.00     |
+      | A010       | Nurul Izzah      | Malware Analysis       | RM82000.00     |
+      | A009       | Kevin Lim        | Digital Forensics      | RM163000.00    |
+      | A008       | Farah Aina       | SIEM Monitoring        | RM81000.00     |
+      | A007       | Muhammad Ali     | Network Security       | RM44000.00     |
+      | A006       | Sarah Tan        | Malware Analysis       | RM224000.00    |
+      | A032       | Salina Ahmad     | Malware Analysis       | RM39000.00     |
+      | A030       | Nurul Ain        | SIEM Monitoring        | RM16000.00     |
+      | A028       | Suzana Omar      | Malware Analysis       | RM29000.00     |
+      | A026       | Zaiton Ibrahim   | SIEM Monitoring        | RM64000.00     |
+      | A024       | Aina Mardiah     | Malware Analysis       | RM41000.00     |
+      | A031       | Farid Nazri      | Digital Forensics      | RM144000.00    |
+      | A029       | Azman Hashim     | Network Security       | RM22000.00     |
+      | A027       | Vinod Kumar      | Digital Forensics      | RM142000.00    |
+      | A025       | Khairul Anwar    | Network Security       | RM22000.00     |
+      | A023       | Lee Chong Wei    | Digital Forensics      | RM91000.00     |
+      | A005       | Lim Wei Jie      | Network Security       | RM100000.00    |
+      | A004       | Mohd Rizal       | SIEM Monitoring        | RM69000.00     |
+      | A003       | Siti Aminah      | Digital Forensics      | RM185000.00    |
+      | A002       | Ahmad Faiz       | Malware Analysis       | RM185000.00    |
+      | A001       | Nur Syafiqah     | Network Security       | RM88000.00     |
+      | A022       | Munirah Hassan   | SIEM Monitoring        | RM55000.00     |
+      | A020       | Nadia Zulkifli   | Malware Analysis       | RM116000.00    |
+      | A018       | Fatin Liyana     | SIEM Monitoring        | RM30000.00     |
+      | A016       | Siti Hajar       | Malware Analysis       | RM132000.00    |
+      | A014       | Noraini Ahmad    | SIEM Monitoring        | RM64000.00     |
+      | A021       | Syed Ahmad       | Network Security       | RM25000.00     |
+      | A019       | Ismail Bin Yusof | Digital Forensics      | RM143000.00    |
+      | A017       | Razak Ahmad      | Network Security       | RM35000.00     |
+      | A015       | Tan Wei Ming     | Digital Forensics      | RM149000.00    |
+      | A013       | Amirul Hakim     | Network Security       | RM36000.00     |
++------------+------------------+------------------------+----------------+
+
+? DETAILED RESOLVED INCIDENTS (LIFO Order)
+================================================================================
+
+? RESOLVED #1 (MOST RECENT)
+   Analyst: Nabila Ishak (A044)
+   Expertise: Malware Analysis
+   Incidents resolved: 1
+   Total impact cost saved: RM15000.0
+
+  Incidents handled by Nabila Ishak:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC120     | Trojan          | 3      | 2026-01-18   | 5        | RM15000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #2
+   Analyst: Shahrul Nizam (A043)
+   Expertise: Digital Forensics
+   Incidents resolved: 2
+   Total impact cost saved: RM145000.0
+
+  Incidents handled by Shahrul Nizam:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC118     | Ransomware      | 5      | 2026-01-17   | 12       | RM91000.00   |
+  | INC119     | Data Breach     | 4      | 2026-01-20   | 9        | RM54000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #3
+   Analyst: Linda Tan (A012)
+   Expertise: Malware Analysis
+   Incidents resolved: 4
+   Total impact cost saved: RM212000.0
+
+  Incidents handled by Linda Tan:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC049     | Ransomware      | 5      | 2026-01-18   | 10       | RM88000.00   |
+  | INC050     | Trojan          | 3      | 2026-01-20   | 5        | RM15000.00   |
+  | INC051     | Malware         | 4      | 2026-01-22   | 6        | RM27000.00   |
+  | INC052     | Ransomware      | 5      | 2026-01-25   | 9        | RM82000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #4
+   Analyst: Hafiz Jamal (A011)
+   Expertise: Network Security
+   Incidents resolved: 4
+   Total impact cost saved: RM64000.0
+
+  Incidents handled by Hafiz Jamal:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC045     | DDoS            | 3      | 2026-01-19   | 4        | RM19000.00   |
+  | INC046     | Phishing        | 2      | 2026-01-21   | 2        | RM6000.00    |
+  | INC047     | Malware         | 3      | 2026-01-24   | 5        | RM14000.00   |
+  | INC048     | DDoS            | 4      | 2026-01-27   | 6        | RM25000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #5
+   Analyst: Zarina Mahmud (A042)
+   Expertise: SIEM Monitoring
+   Incidents resolved: 2
+   Total impact cost saved: RM55000.0
+
+  Incidents handled by Zarina Mahmud:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC116     | Data Breach     | 4      | 2026-01-18   | 8        | RM42000.00   |
+  | INC117     | Malware         | 3      | 2026-01-21   | 4        | RM13000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #6
+   Analyst: Fadhilah Salleh (A040)
+   Expertise: Malware Analysis
+   Incidents resolved: 2
+   Total impact cost saved: RM40000.0
+
+  Incidents handled by Fadhilah Salleh:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC112     | Trojan          | 3      | 2026-01-18   | 5        | RM14000.00   |
+  | INC113     | Malware         | 4      | 2026-01-21   | 6        | RM26000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #7
+   Analyst: Norazlina Ahmad (A038)
+   Expertise: SIEM Monitoring
+   Incidents resolved: 2
+   Total impact cost saved: RM36000.0
+
+  Incidents handled by Norazlina Ahmad:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC108     | Malware         | 3      | 2026-01-18   | 4        | RM12000.00   |
+  | INC109     | DDoS            | 4      | 2026-01-21   | 6        | RM24000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #8
+   Analyst: Mastura Jamil (A036)
+   Expertise: Malware Analysis
+   Incidents resolved: 2
+   Total impact cost saved: RM27000.0
+
+  Incidents handled by Mastura Jamil:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC104     | Trojan          | 3      | 2026-01-18   | 4        | RM12000.00   |
+  | INC105     | Malware         | 3      | 2026-01-21   | 5        | RM15000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #9
+   Analyst: Julia Ramli (A034)
+   Expertise: SIEM Monitoring
+   Incidents resolved: 2
+   Total impact cost saved: RM60000.0
+
+  Incidents handled by Julia Ramli:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC100     | Data Breach     | 4      | 2026-01-18   | 8        | RM44000.00   |
+  | INC101     | DDoS            | 3      | 2026-01-21   | 5        | RM16000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #10
+   Analyst: Raja Hamzah (A041)
+   Expertise: Network Security
+   Incidents resolved: 2
+   Total impact cost saved: RM21000.0
+
+  Incidents handled by Raja Hamzah:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC114     | DDoS            | 3      | 2026-01-19   | 4        | RM15000.00   |
+  | INC115     | Phishing        | 2      | 2026-01-22   | 3        | RM6000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #11
+   Analyst: Kamal Azman (A039)
+   Expertise: Digital Forensics
+   Incidents resolved: 2
+   Total impact cost saved: RM92000.0
+
+  Incidents handled by Kamal Azman:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC110     | Ransomware      | 5      | 2026-01-17   | 11       | RM88000.00   |
+  | INC111     | Phishing        | 2      | 2026-01-20   | 2        | RM4000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #12
+   Analyst: Hairul Nizam (A037)
+   Expertise: Network Security
+   Incidents resolved: 2
+   Total impact cost saved: RM24000.0
+
+  Incidents handled by Hairul Nizam:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC106     | Phishing        | 2      | 2026-01-19   | 3        | RM7000.00    |
+  | INC107     | DDoS            | 3      | 2026-01-22   | 5        | RM17000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #13
+   Analyst: Azhar Ibrahim (A035)
+   Expertise: Digital Forensics
+   Incidents resolved: 2
+   Total impact cost saved: RM133000.0
+
+  Incidents handled by Azhar Ibrahim:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC102     | Ransomware      | 5      | 2026-01-17   | 10       | RM85000.00   |
+  | INC103     | Data Breach     | 4      | 2026-01-20   | 8        | RM48000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #14
+   Analyst: Rizuan Manap (A033)
+   Expertise: Network Security
+   Incidents resolved: 2
+   Total impact cost saved: RM21000.0
+
+  Incidents handled by Rizuan Manap:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC098     | DDoS            | 3      | 2026-01-19   | 4        | RM15000.00   |
+  | INC099     | Phishing        | 2      | 2026-01-22   | 2        | RM6000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #15
+   Analyst: Nurul Izzah (A010)
+   Expertise: Malware Analysis
+   Incidents resolved: 4
+   Total impact cost saved: RM82000.0
+
+  Incidents handled by Nurul Izzah:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC041     | Trojan          | 3      | 2026-01-18   | 5        | RM14000.00   |
+  | INC042     | Ransomware      | 4      | 2026-01-20   | 8        | RM32000.00   |
+  | INC043     | Malware         | 3      | 2026-01-23   | 4        | RM15000.00   |
+  | INC044     | Trojan          | 4      | 2026-01-26   | 6        | RM21000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #16
+   Analyst: Kevin Lim (A009)
+   Expertise: Digital Forensics
+   Incidents resolved: 4
+   Total impact cost saved: RM163000.0
+
+  Incidents handled by Kevin Lim:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC037     | Ransomware      | 5      | 2026-01-17   | 12       | RM85000.00   |
+  | INC038     | Phishing        | 2      | 2026-01-19   | 2        | RM4000.00    |
+  | INC039     | Data Breach     | 4      | 2026-01-22   | 9        | RM60000.00   |
+  | INC040     | Malware         | 3      | 2026-01-25   | 5        | RM14000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #17
+   Analyst: Farah Aina (A008)
+   Expertise: SIEM Monitoring
+   Incidents resolved: 4
+   Total impact cost saved: RM81000.0
+
+  Incidents handled by Farah Aina:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC033     | Data Breach     | 4      | 2026-01-18   | 8        | RM45000.00   |
+  | INC034     | Malware         | 3      | 2026-01-20   | 4        | RM12000.00   |
+  | INC035     | DDoS            | 3      | 2026-01-23   | 5        | RM19000.00   |
+  | INC036     | Phishing        | 2      | 2026-01-26   | 2        | RM5000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #18
+   Analyst: Muhammad Ali (A007)
+   Expertise: Network Security
+   Incidents resolved: 4
+   Total impact cost saved: RM44000.0
+
+  Incidents handled by Muhammad Ali:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC029     | Phishing        | 2      | 2026-01-17   | 3        | RM7000.00    |
+  | INC030     | DDoS            | 3      | 2026-01-19   | 5        | RM18000.00   |
+  | INC031     | Malware         | 3      | 2026-01-22   | 4        | RM13000.00   |
+  | INC032     | Phishing        | 2      | 2026-01-25   | 2        | RM6000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #19
+   Analyst: Sarah Tan (A006)
+   Expertise: Malware Analysis
+   Incidents resolved: 4
+   Total impact cost saved: RM224000.0
+
+  Incidents handled by Sarah Tan:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC025     | Ransomware      | 5      | 2026-01-16   | 12       | RM95000.00   |
+  | INC026     | Trojan          | 3      | 2026-01-19   | 4        | RM16000.00   |
+  | INC027     | Malware         | 4      | 2026-01-22   | 6        | RM25000.00   |
+  | INC028     | Ransomware      | 5      | 2026-01-25   | 10       | RM88000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #20
+   Analyst: Salina Ahmad (A032)
+   Expertise: Malware Analysis
+   Incidents resolved: 2
+   Total impact cost saved: RM39000.0
+
+  Incidents handled by Salina Ahmad:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC096     | Trojan          | 3      | 2026-01-18   | 5        | RM14000.00   |
+  | INC097     | Malware         | 4      | 2026-01-21   | 6        | RM25000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #21
+   Analyst: Nurul Ain (A030)
+   Expertise: SIEM Monitoring
+   Incidents resolved: 2
+   Total impact cost saved: RM16000.0
+
+  Incidents handled by Nurul Ain:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC092     | Malware         | 3      | 2026-01-18   | 4        | RM11000.00   |
+  | INC093     | Phishing        | 2      | 2026-01-21   | 2        | RM5000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #22
+   Analyst: Suzana Omar (A028)
+   Expertise: Malware Analysis
+   Incidents resolved: 2
+   Total impact cost saved: RM29000.0
+
+  Incidents handled by Suzana Omar:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC088     | Trojan          | 3      | 2026-01-18   | 4        | RM13000.00   |
+  | INC089     | Malware         | 3      | 2026-01-21   | 5        | RM16000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #23
+   Analyst: Zaiton Ibrahim (A026)
+   Expertise: SIEM Monitoring
+   Incidents resolved: 2
+   Total impact cost saved: RM64000.0
+
+  Incidents handled by Zaiton Ibrahim:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC084     | Data Breach     | 4      | 2026-01-18   | 9        | RM46000.00   |
+  | INC085     | DDoS            | 3      | 2026-01-21   | 5        | RM18000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #24
+   Analyst: Aina Mardiah (A024)
+   Expertise: Malware Analysis
+   Incidents resolved: 2
+   Total impact cost saved: RM41000.0
+
+  Incidents handled by Aina Mardiah:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC080     | Trojan          | 3      | 2026-01-18   | 5        | RM15000.00   |
+  | INC081     | Malware         | 4      | 2026-01-21   | 6        | RM26000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #25
+   Analyst: Farid Nazri (A031)
+   Expertise: Digital Forensics
+   Incidents resolved: 2
+   Total impact cost saved: RM144000.0
+
+  Incidents handled by Farid Nazri:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC094     | Data Breach     | 4      | 2026-01-17   | 9        | RM58000.00   |
+  | INC095     | Ransomware      | 5      | 2026-01-20   | 11       | RM86000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #26
+   Analyst: Azman Hashim (A029)
+   Expertise: Network Security
+   Incidents resolved: 2
+   Total impact cost saved: RM22000.0
+
+  Incidents handled by Azman Hashim:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC090     | Phishing        | 2      | 2026-01-19   | 2        | RM5000.00    |
+  | INC091     | DDoS            | 3      | 2026-01-22   | 5        | RM17000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #27
+   Analyst: Vinod Kumar (A027)
+   Expertise: Digital Forensics
+   Incidents resolved: 2
+   Total impact cost saved: RM142000.0
+
+  Incidents handled by Vinod Kumar:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC086     | Ransomware      | 5      | 2026-01-17   | 12       | RM90000.00   |
+  | INC087     | Data Breach     | 4      | 2026-01-20   | 8        | RM52000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #28
+   Analyst: Khairul Anwar (A025)
+   Expertise: Network Security
+   Incidents resolved: 2
+   Total impact cost saved: RM22000.0
+
+  Incidents handled by Khairul Anwar:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC082     | DDoS            | 3      | 2026-01-19   | 4        | RM16000.00   |
+  | INC083     | Phishing        | 2      | 2026-01-22   | 3        | RM6000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #29
+   Analyst: Lee Chong Wei (A023)
+   Expertise: Digital Forensics
+   Incidents resolved: 2
+   Total impact cost saved: RM91000.0
+
+  Incidents handled by Lee Chong Wei:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC078     | Ransomware      | 5      | 2026-01-17   | 10       | RM87000.00   |
+  | INC079     | Phishing        | 2      | 2026-01-20   | 2        | RM4000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #30
+   Analyst: Lim Wei Jie (A005)
+   Expertise: Network Security
+   Incidents resolved: 5
+   Total impact cost saved: RM100000.0
+
+  Incidents handled by Lim Wei Jie:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC020     | Malware         | 4      | 2026-01-15   | 6        | RM28000.00   |
+  | INC021     | Phishing        | 2      | 2026-01-17   | 3        | RM8000.00    |
+  | INC022     | DDoS            | 3      | 2026-01-19   | 4        | RM15000.00   |
+  | INC023     | Ransomware      | 4      | 2026-01-22   | 7        | RM35000.00   |
+  | INC024     | Trojan          | 3      | 2026-01-25   | 5        | RM14000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #31
+   Analyst: Mohd Rizal (A004)
+   Expertise: SIEM Monitoring
+   Incidents resolved: 4
+   Total impact cost saved: RM69000.0
+
+  Incidents handled by Mohd Rizal:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC016     | DDoS            | 3      | 2026-01-14   | 5        | RM22000.00   |
+  | INC017     | Phishing        | 2      | 2026-01-17   | 3        | RM7000.00    |
+  | INC018     | DDoS            | 4      | 2026-01-20   | 6        | RM28000.00   |
+  | INC019     | Malware         | 3      | 2026-01-23   | 4        | RM12000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #32
+   Analyst: Siti Aminah (A003)
+   Expertise: Digital Forensics
+   Incidents resolved: 4
+   Total impact cost saved: RM185000.0
+
+  Incidents handled by Siti Aminah:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC012     | Data Breach     | 4      | 2026-01-12   | 10       | RM75000.00   |
+  | INC013     | Phishing        | 2      | 2026-01-15   | 2        | RM5000.00    |
+  | INC014     | Data Breach     | 5      | 2026-01-18   | 12       | RM90000.00   |
+  | INC015     | Malware         | 3      | 2026-01-21   | 5        | RM15000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #33
+   Analyst: Ahmad Faiz (A002)
+   Expertise: Malware Analysis
+   Incidents resolved: 6
+   Total impact cost saved: RM185000.0
+
+  Incidents handled by Ahmad Faiz:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC006     | Ransomware      | 5      | 2026-01-11   | 8        | RM50000.00   |
+  | INC007     | Trojan          | 3      | 2026-01-14   | 5        | RM18000.00   |
+  | INC008     | Malware         | 4      | 2026-01-16   | 6        | RM27000.00   |
+  | INC009     | Ransomware      | 5      | 2026-01-19   | 9        | RM55000.00   |
+  | INC010     | Trojan          | 3      | 2026-01-22   | 4        | RM16000.00   |
+  | INC011     | Malware         | 3      | 2026-01-25   | 5        | RM19000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #34
+   Analyst: Nur Syafiqah (A001)
+   Expertise: Network Security
+   Incidents resolved: 5
+   Total impact cost saved: RM88000.0
+
+  Incidents handled by Nur Syafiqah:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC001     | Phishing        | 3      | 2026-01-10   | 4        | RM15000.00   |
+  | INC002     | DDoS            | 4      | 2026-01-12   | 6        | RM25000.00   |
+  | INC003     | Malware         | 3      | 2026-01-15   | 5        | RM18000.00   |
+  | INC004     | Phishing        | 2      | 2026-01-18   | 3        | RM8000.00    |
+  | INC005     | DDoS            | 3      | 2026-01-20   | 4        | RM22000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #35
+   Analyst: Munirah Hassan (A022)
+   Expertise: SIEM Monitoring
+   Incidents resolved: 2
+   Total impact cost saved: RM55000.0
+
+  Incidents handled by Munirah Hassan:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC076     | Data Breach     | 4      | 2026-01-18   | 8        | RM43000.00   |
+  | INC077     | Malware         | 3      | 2026-01-21   | 4        | RM12000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #36
+   Analyst: Nadia Zulkifli (A020)
+   Expertise: Malware Analysis
+   Incidents resolved: 3
+   Total impact cost saved: RM116000.0
+
+  Incidents handled by Nadia Zulkifli:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC071     | Trojan          | 3      | 2026-01-18   | 5        | RM14000.00   |
+  | INC072     | Malware         | 3      | 2026-01-21   | 4        | RM13000.00   |
+  | INC073     | Ransomware      | 5      | 2026-01-24   | 11       | RM89000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #37
+   Analyst: Fatin Liyana (A018)
+   Expertise: SIEM Monitoring
+   Incidents resolved: 2
+   Total impact cost saved: RM30000.0
+
+  Incidents handled by Fatin Liyana:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC067     | DDoS            | 4      | 2026-01-18   | 6        | RM24000.00   |
+  | INC068     | Phishing        | 2      | 2026-01-21   | 3        | RM6000.00    |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #38
+   Analyst: Siti Hajar (A016)
+   Expertise: Malware Analysis
+   Incidents resolved: 3
+   Total impact cost saved: RM132000.0
+
+  Incidents handled by Siti Hajar:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC061     | Trojan          | 3      | 2026-01-18   | 4        | RM15000.00   |
+  | INC062     | Malware         | 4      | 2026-01-21   | 6        | RM26000.00   |
+  | INC063     | Ransomware      | 5      | 2026-01-24   | 10       | RM91000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #39
+   Analyst: Noraini Ahmad (A014)
+   Expertise: SIEM Monitoring
+   Incidents resolved: 3
+   Total impact cost saved: RM64000.0
+
+  Incidents handled by Noraini Ahmad:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC056     | Data Breach     | 4      | 2026-01-18   | 8        | RM42000.00   |
+  | INC057     | Phishing        | 2      | 2026-01-21   | 2        | RM5000.00    |
+  | INC058     | DDoS            | 3      | 2026-01-24   | 5        | RM17000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #40
+   Analyst: Syed Ahmad (A021)
+   Expertise: Network Security
+   Incidents resolved: 2
+   Total impact cost saved: RM25000.0
+
+  Incidents handled by Syed Ahmad:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC074     | Phishing        | 2      | 2026-01-19   | 3        | RM7000.00    |
+  | INC075     | DDoS            | 3      | 2026-01-22   | 5        | RM18000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #41
+   Analyst: Ismail Bin Yusof (A019)
+   Expertise: Digital Forensics
+   Incidents resolved: 2
+   Total impact cost saved: RM143000.0
+
+  Incidents handled by Ismail Bin Yusof:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC069     | Data Breach     | 5      | 2026-01-17   | 12       | RM95000.00   |
+  | INC070     | Ransomware      | 4      | 2026-01-20   | 8        | RM48000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #42
+   Analyst: Razak Ahmad (A017)
+   Expertise: Network Security
+   Incidents resolved: 3
+   Total impact cost saved: RM35000.0
+
+  Incidents handled by Razak Ahmad:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC064     | Phishing        | 2      | 2026-01-19   | 2        | RM6000.00    |
+  | INC065     | DDoS            | 3      | 2026-01-22   | 5        | RM17000.00   |
+  | INC066     | Malware         | 3      | 2026-01-25   | 4        | RM12000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #43
+   Analyst: Tan Wei Ming (A015)
+   Expertise: Digital Forensics
+   Incidents resolved: 2
+   Total impact cost saved: RM149000.0
+
+  Incidents handled by Tan Wei Ming:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC059     | Ransomware      | 5      | 2026-01-17   | 11       | RM86000.00   |
+  | INC060     | Data Breach     | 4      | 2026-01-20   | 9        | RM63000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+? RESOLVED #44
+   Analyst: Amirul Hakim (A013)
+   Expertise: Network Security
+   Incidents resolved: 3
+   Total impact cost saved: RM36000.0
+
+  Incidents handled by Amirul Hakim:
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | IncidentID | Incident Type   | Severity| Report Date | Est Hours| Impact Cost  |
+  +------------+-----------------+--------+--------------+----------+--------------+
+  | INC053     | Phishing        | 2      | 2026-01-19   | 3        | RM7000.00    |
+  | INC054     | DDoS            | 3      | 2026-01-21   | 4        | RM16000.00   |
+  | INC055     | Malware         | 3      | 2026-01-24   | 5        | RM13000.00   |
+  +------------+-----------------+--------+--------------+----------+--------------+
+   --------------------------------------------------
+
+Press Enter to continue...
+
+======================================================================
+              FINAL SUMMARY REPORT
+======================================================================
+
+? DATA STRUCTURES USED (Based on Lecture Notes):
+   1. LINKED LIST (Chapter 4) - Store analysts
+      • Head points to: Nur Syafiqah
+      • Size: 44
+      • Add counter: 44
+      • Remove counter: 0
+
+   2. QUEUES (Chapter 6) - FIFO Routing
+      • Internal Queue: 0 (Enqueues: 16, Dequeues: 16)
+      • External Queue: 0 (Enqueues: 16, Dequeues: 16)
+      • Critical Queue: 0 (Enqueues: 12, Dequeues: 12)
+
+   3. STACK (Chapter 5) - LIFO Resolution Tracking
+      • Size: 44
+      • Pushes: 44
+      • Pops: 0
+
+? MASTER COUNTER TABLE (As Requested):
++--------------------------------------+------------+
+| Counter Description                  | Value      |
++--------------------------------------+------------+
+| Total Analysts                       |         44 |
+| Total Incidents                      |        120 |
+| Total Resolved                       |         44 |
+| LinkedList Add Counter               |         44 |
+| LinkedList Remove Counter            |          0 |
+| Internal Queue Enqueue Counter       |         16 |
+| Internal Queue Dequeue Counter       |         16 |
+| External Queue Enqueue Counter       |         16 |
+| External Queue Dequeue Counter       |         16 |
+| Critical Queue Enqueue Counter       |         12 |
+| Critical Queue Dequeue Counter       |         12 |
+| Stack Push Counter                   |         44 |
+| Stack Pop Counter                    |          0 |
++--------------------------------------+------------+
+
+======================================================================
+   PROGRAM COMPLETED SUCCESSFULLY!
+======================================================================

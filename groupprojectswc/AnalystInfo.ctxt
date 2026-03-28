@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=AnalystInfo
+comment1.params=analystId\ analystName\ expertiseArea
+comment1.target=AnalystInfo(java.lang.String,\ java.lang.String,\ java.lang.String)
+comment10.params=
+comment10.target=void\ displayAnalystInfo()
+comment11.params=
+comment11.target=void\ displayIncidents()
+comment12.params=
+comment12.target=java.lang.String\ toString()
+comment2.params=
+comment2.target=java.lang.String\ getAnalystId()
+comment3.params=
+comment3.target=java.lang.String\ getAnalystName()
+comment4.params=
+comment4.target=java.lang.String\ getExpertiseArea()
+comment5.params=
+comment5.target=java.util.ArrayList\ getIncidents()
+comment6.params=
+comment6.target=int\ getIncidentCounter()
+comment7.params=incident
+comment7.target=void\ addIncident(IncidentInfo)
+comment8.params=
+comment8.target=int\ getIncidentCount()
+comment9.params=
+comment9.target=double\ getTotalImpactCost()
+numComments=13

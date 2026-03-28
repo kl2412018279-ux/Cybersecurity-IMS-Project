@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=IncidentInfo
+comment1.params=incidentId\ incidentType\ severityLevel\ reportDate\ estimatedResolutionTime\ impactCost
+comment1.target=IncidentInfo(java.lang.String,\ java.lang.String,\ int,\ java.time.LocalDate,\ int,\ double)
+comment2.params=
+comment2.target=java.lang.String\ getIncidentId()
+comment3.params=
+comment3.target=java.lang.String\ getIncidentType()
+comment4.params=
+comment4.target=int\ getSeverityLevel()
+comment5.params=
+comment5.target=java.time.LocalDate\ getReportDate()
+comment6.params=
+comment6.target=int\ getEstimatedResolutionTime()
+comment7.params=
+comment7.target=double\ getImpactCost()
+comment8.params=
+comment8.target=void\ display()
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10

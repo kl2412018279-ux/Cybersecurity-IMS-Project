@@ -1,0 +1,30 @@
+#BlueJ class context
+comment0.target=LinkedList
+comment1.params=
+comment1.target=LinkedList()
+comment10.params=
+comment10.target=void\ displayAll()
+comment10.text=\r\n\ Display\ all\ items\ in\ the\ list\ (traversal)\r\n\ As\ shown\ in\ lecture\:\ traverse\ using\ reference\ variable\r\n
+comment11.params=
+comment11.target=Node\ getHead()
+comment2.params=
+comment2.target=boolean\ isEmpty()
+comment3.params=
+comment3.target=int\ getSize()
+comment4.params=
+comment4.target=int\ getAddCounter()
+comment5.params=
+comment5.target=int\ getRemoveCounter()
+comment6.params=data
+comment6.target=void\ addFirst(AnalystInfo)
+comment6.text=\r\n\ Add\ a\ new\ node\ at\ the\ beginning\ (addFirst\ as\ in\ lecture)\r\n\ As\ shown\ in\ slide\:\ Insert\ as\ first\ element\r\n
+comment7.params=data
+comment7.target=void\ addLast(AnalystInfo)
+comment7.text=\r\n\ Add\ a\ new\ node\ at\ the\ end\ (addLast\ as\ in\ lecture)\r\n\ As\ shown\ in\ slide\:\ Building\ a\ linked\ list\ forward\r\n
+comment8.params=
+comment8.target=AnalystInfo\ removeFirst()
+comment8.text=\r\n\ Remove\ first\ node\ (as\ shown\ in\ lecture)\r\n\ As\ per\ slide\:\ q\ \=\ p.link;\ p.link\ \=\ q.link;\r\n
+comment9.params=index
+comment9.target=AnalystInfo\ get(int)
+comment9.text=\r\n\ Get\ data\ at\ specific\ index\r\n\ Requires\ traversal\ as\ shown\ in\ lecture\r\n
+numComments=12

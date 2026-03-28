@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=IncidentManagementSystem
+comment1.params=
+comment1.target=IncidentManagementSystem()
+comment10.params=
+comment10.target=void\ phase3_ProcessIncidents()
+comment11.params=
+comment11.target=void\ displayFinalSummary()
+comment12.params=
+comment12.target=void\ waitForEnter()
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+comment3.params=
+comment3.target=void\ run()
+comment4.params=
+comment4.target=void\ printHeader()
+comment5.params=
+comment5.target=void\ phase1_ReadData()
+comment6.params=analystId
+comment6.target=AnalystInfo\ findAnalyst(java.lang.String)
+comment7.params=
+comment7.target=void\ createSampleData()
+comment8.params=
+comment8.target=void\ displayAllAnalysts()
+comment9.params=
+comment9.target=void\ phase2_AssignToQueues()
+numComments=13

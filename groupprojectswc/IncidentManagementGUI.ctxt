@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=IncidentManagementGUI
+comment1.params=
+comment1.target=IncidentManagementGUI()
+comment10.params=
+comment10.target=void\ updateSummaryArea()
+comment11.params=
+comment11.target=void\ showAbout()
+comment12.params=args
+comment12.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=void\ setupMenu()
+comment3.params=
+comment3.target=void\ setupTabs()
+comment4.params=
+comment4.target=void\ loadData()
+comment5.params=
+comment5.target=void\ updateAnalystTable()
+comment6.params=table\ value\ isSelected\ hasFocus\ row\ column
+comment6.target=java.awt.Component\ getTableCellRendererComponent(javax.swing.JTable,\ java.lang.Object,\ boolean,\ boolean,\ int,\ int)
+comment7.params=table\ value\ isSelected\ hasFocus\ row\ column
+comment7.target=java.awt.Component\ getTableCellRendererComponent(javax.swing.JTable,\ java.lang.Object,\ boolean,\ boolean,\ int,\ int)
+comment8.params=
+comment8.target=void\ updateQueueArea()
+comment9.params=
+comment9.target=void\ updateStackArea()
+numComments=13

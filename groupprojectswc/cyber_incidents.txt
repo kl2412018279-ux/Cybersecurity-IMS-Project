@@ -1,0 +1,120 @@
+A001|Nur Syafiqah|Network Security|INC001|Phishing|3|2026-01-10|4|15000
+A001|Nur Syafiqah|Network Security|INC002|DDoS|4|2026-01-12|6|25000
+A001|Nur Syafiqah|Network Security|INC003|Malware|3|2026-01-15|5|18000
+A001|Nur Syafiqah|Network Security|INC004|Phishing|2|2026-01-18|3|8000
+A001|Nur Syafiqah|Network Security|INC005|DDoS|3|2026-01-20|4|22000
+A002|Ahmad Faiz|Malware Analysis|INC006|Ransomware|5|2026-01-11|8|50000
+A002|Ahmad Faiz|Malware Analysis|INC007|Trojan|3|2026-01-14|5|18000
+A002|Ahmad Faiz|Malware Analysis|INC008|Malware|4|2026-01-16|6|27000
+A002|Ahmad Faiz|Malware Analysis|INC009|Ransomware|5|2026-01-19|9|55000
+A002|Ahmad Faiz|Malware Analysis|INC010|Trojan|3|2026-01-22|4|16000
+A002|Ahmad Faiz|Malware Analysis|INC011|Malware|3|2026-01-25|5|19000
+A003|Siti Aminah|Digital Forensics|INC012|Data Breach|4|2026-01-12|10|75000
+A003|Siti Aminah|Digital Forensics|INC013|Phishing|2|2026-01-15|2|5000
+A003|Siti Aminah|Digital Forensics|INC014|Data Breach|5|2026-01-18|12|90000
+A003|Siti Aminah|Digital Forensics|INC015|Malware|3|2026-01-21|5|15000
+A004|Mohd Rizal|SIEM Monitoring|INC016|DDoS|3|2026-01-14|5|22000
+A004|Mohd Rizal|SIEM Monitoring|INC017|Phishing|2|2026-01-17|3|7000
+A004|Mohd Rizal|SIEM Monitoring|INC018|DDoS|4|2026-01-20|6|28000
+A004|Mohd Rizal|SIEM Monitoring|INC019|Malware|3|2026-01-23|4|12000
+A005|Lim Wei Jie|Network Security|INC020|Malware|4|2026-01-15|6|28000
+A005|Lim Wei Jie|Network Security|INC021|Phishing|2|2026-01-17|3|8000
+A005|Lim Wei Jie|Network Security|INC022|DDoS|3|2026-01-19|4|15000
+A005|Lim Wei Jie|Network Security|INC023|Ransomware|4|2026-01-22|7|35000
+A005|Lim Wei Jie|Network Security|INC024|Trojan|3|2026-01-25|5|14000
+A006|Sarah Tan|Malware Analysis|INC025|Ransomware|5|2026-01-16|12|95000
+A006|Sarah Tan|Malware Analysis|INC026|Trojan|3|2026-01-19|4|16000
+A006|Sarah Tan|Malware Analysis|INC027|Malware|4|2026-01-22|6|25000
+A006|Sarah Tan|Malware Analysis|INC028|Ransomware|5|2026-01-25|10|88000
+A007|Muhammad Ali|Network Security|INC029|Phishing|2|2026-01-17|3|7000
+A007|Muhammad Ali|Network Security|INC030|DDoS|3|2026-01-19|5|18000
+A007|Muhammad Ali|Network Security|INC031|Malware|3|2026-01-22|4|13000
+A007|Muhammad Ali|Network Security|INC032|Phishing|2|2026-01-25|2|6000
+A008|Farah Aina|SIEM Monitoring|INC033|Data Breach|4|2026-01-18|8|45000
+A008|Farah Aina|SIEM Monitoring|INC034|Malware|3|2026-01-20|4|12000
+A008|Farah Aina|SIEM Monitoring|INC035|DDoS|3|2026-01-23|5|19000
+A008|Farah Aina|SIEM Monitoring|INC036|Phishing|2|2026-01-26|2|5000
+A009|Kevin Lim|Digital Forensics|INC037|Ransomware|5|2026-01-17|12|85000
+A009|Kevin Lim|Digital Forensics|INC038|Phishing|2|2026-01-19|2|4000
+A009|Kevin Lim|Digital Forensics|INC039|Data Breach|4|2026-01-22|9|60000
+A009|Kevin Lim|Digital Forensics|INC040|Malware|3|2026-01-25|5|14000
+A010|Nurul Izzah|Malware Analysis|INC041|Trojan|3|2026-01-18|5|14000
+A010|Nurul Izzah|Malware Analysis|INC042|Ransomware|4|2026-01-20|8|32000
+A010|Nurul Izzah|Malware Analysis|INC043|Malware|3|2026-01-23|4|15000
+A010|Nurul Izzah|Malware Analysis|INC044|Trojan|4|2026-01-26|6|21000
+A011|Hafiz Jamal|Network Security|INC045|DDoS|3|2026-01-19|4|19000
+A011|Hafiz Jamal|Network Security|INC046|Phishing|2|2026-01-21|2|6000
+A011|Hafiz Jamal|Network Security|INC047|Malware|3|2026-01-24|5|14000
+A011|Hafiz Jamal|Network Security|INC048|DDoS|4|2026-01-27|6|25000
+A012|Linda Tan|Malware Analysis|INC049|Ransomware|5|2026-01-18|10|88000
+A012|Linda Tan|Malware Analysis|INC050|Trojan|3|2026-01-20|5|15000
+A012|Linda Tan|Malware Analysis|INC051|Malware|4|2026-01-22|6|27000
+A012|Linda Tan|Malware Analysis|INC052|Ransomware|5|2026-01-25|9|82000
+A013|Amirul Hakim|Network Security|INC053|Phishing|2|2026-01-19|3|7000
+A013|Amirul Hakim|Network Security|INC054|DDoS|3|2026-01-21|4|16000
+A013|Amirul Hakim|Network Security|INC055|Malware|3|2026-01-24|5|13000
+A014|Noraini Ahmad|SIEM Monitoring|INC056|Data Breach|4|2026-01-18|8|42000
+A014|Noraini Ahmad|SIEM Monitoring|INC057|Phishing|2|2026-01-21|2|5000
+A014|Noraini Ahmad|SIEM Monitoring|INC058|DDoS|3|2026-01-24|5|17000
+A015|Tan Wei Ming|Digital Forensics|INC059|Ransomware|5|2026-01-17|11|86000
+A015|Tan Wei Ming|Digital Forensics|INC060|Data Breach|4|2026-01-20|9|63000
+A016|Siti Hajar|Malware Analysis|INC061|Trojan|3|2026-01-18|4|15000
+A016|Siti Hajar|Malware Analysis|INC062|Malware|4|2026-01-21|6|26000
+A016|Siti Hajar|Malware Analysis|INC063|Ransomware|5|2026-01-24|10|91000
+A017|Razak Ahmad|Network Security|INC064|Phishing|2|2026-01-19|2|6000
+A017|Razak Ahmad|Network Security|INC065|DDoS|3|2026-01-22|5|17000
+A017|Razak Ahmad|Network Security|INC066|Malware|3|2026-01-25|4|12000
+A018|Fatin Liyana|SIEM Monitoring|INC067|DDoS|4|2026-01-18|6|24000
+A018|Fatin Liyana|SIEM Monitoring|INC068|Phishing|2|2026-01-21|3|6000
+A019|Ismail Bin Yusof|Digital Forensics|INC069|Data Breach|5|2026-01-17|12|95000
+A019|Ismail Bin Yusof|Digital Forensics|INC070|Ransomware|4|2026-01-20|8|48000
+A020|Nadia Zulkifli|Malware Analysis|INC071|Trojan|3|2026-01-18|5|14000
+A020|Nadia Zulkifli|Malware Analysis|INC072|Malware|3|2026-01-21|4|13000
+A020|Nadia Zulkifli|Malware Analysis|INC073|Ransomware|5|2026-01-24|11|89000
+A021|Syed Ahmad|Network Security|INC074|Phishing|2|2026-01-19|3|7000
+A021|Syed Ahmad|Network Security|INC075|DDoS|3|2026-01-22|5|18000
+A022|Munirah Hassan|SIEM Monitoring|INC076|Data Breach|4|2026-01-18|8|43000
+A022|Munirah Hassan|SIEM Monitoring|INC077|Malware|3|2026-01-21|4|12000
+A023|Lee Chong Wei|Digital Forensics|INC078|Ransomware|5|2026-01-17|10|87000
+A023|Lee Chong Wei|Digital Forensics|INC079|Phishing|2|2026-01-20|2|4000
+A024|Aina Mardiah|Malware Analysis|INC080|Trojan|3|2026-01-18|5|15000
+A024|Aina Mardiah|Malware Analysis|INC081|Malware|4|2026-01-21|6|26000
+A025|Khairul Anwar|Network Security|INC082|DDoS|3|2026-01-19|4|16000
+A025|Khairul Anwar|Network Security|INC083|Phishing|2|2026-01-22|3|6000
+A026|Zaiton Ibrahim|SIEM Monitoring|INC084|Data Breach|4|2026-01-18|9|46000
+A026|Zaiton Ibrahim|SIEM Monitoring|INC085|DDoS|3|2026-01-21|5|18000
+A027|Vinod Kumar|Digital Forensics|INC086|Ransomware|5|2026-01-17|12|90000
+A027|Vinod Kumar|Digital Forensics|INC087|Data Breach|4|2026-01-20|8|52000
+A028|Suzana Omar|Malware Analysis|INC088|Trojan|3|2026-01-18|4|13000
+A028|Suzana Omar|Malware Analysis|INC089|Malware|3|2026-01-21|5|16000
+A029|Azman Hashim|Network Security|INC090|Phishing|2|2026-01-19|2|5000
+A029|Azman Hashim|Network Security|INC091|DDoS|3|2026-01-22|5|17000
+A030|Nurul Ain|SIEM Monitoring|INC092|Malware|3|2026-01-18|4|11000
+A030|Nurul Ain|SIEM Monitoring|INC093|Phishing|2|2026-01-21|2|5000
+A031|Farid Nazri|Digital Forensics|INC094|Data Breach|4|2026-01-17|9|58000
+A031|Farid Nazri|Digital Forensics|INC095|Ransomware|5|2026-01-20|11|86000
+A032|Salina Ahmad|Malware Analysis|INC096|Trojan|3|2026-01-18|5|14000
+A032|Salina Ahmad|Malware Analysis|INC097|Malware|4|2026-01-21|6|25000
+A033|Rizuan Manap|Network Security|INC098|DDoS|3|2026-01-19|4|15000
+A033|Rizuan Manap|Network Security|INC099|Phishing|2|2026-01-22|2|6000
+A034|Julia Ramli|SIEM Monitoring|INC100|Data Breach|4|2026-01-18|8|44000
+A034|Julia Ramli|SIEM Monitoring|INC101|DDoS|3|2026-01-21|5|16000
+A035|Azhar Ibrahim|Digital Forensics|INC102|Ransomware|5|2026-01-17|10|85000
+A035|Azhar Ibrahim|Digital Forensics|INC103|Data Breach|4|2026-01-20|8|48000
+A036|Mastura Jamil|Malware Analysis|INC104|Trojan|3|2026-01-18|4|12000
+A036|Mastura Jamil|Malware Analysis|INC105|Malware|3|2026-01-21|5|15000
+A037|Hairul Nizam|Network Security|INC106|Phishing|2|2026-01-19|3|7000
+A037|Hairul Nizam|Network Security|INC107|DDoS|3|2026-01-22|5|17000
+A038|Norazlina Ahmad|SIEM Monitoring|INC108|Malware|3|2026-01-18|4|12000
+A038|Norazlina Ahmad|SIEM Monitoring|INC109|DDoS|4|2026-01-21|6|24000
+A039|Kamal Azman|Digital Forensics|INC110|Ransomware|5|2026-01-17|11|88000
+A039|Kamal Azman|Digital Forensics|INC111|Phishing|2|2026-01-20|2|4000
+A040|Fadhilah Salleh|Malware Analysis|INC112|Trojan|3|2026-01-18|5|14000
+A040|Fadhilah Salleh|Malware Analysis|INC113|Malware|4|2026-01-21|6|26000
+A041|Raja Hamzah|Network Security|INC114|DDoS|3|2026-01-19|4|15000
+A041|Raja Hamzah|Network Security|INC115|Phishing|2|2026-01-22|3|6000
+A042|Zarina Mahmud|SIEM Monitoring|INC116|Data Breach|4|2026-01-18|8|42000
+A042|Zarina Mahmud|SIEM Monitoring|INC117|Malware|3|2026-01-21|4|13000
+A043|Shahrul Nizam|Digital Forensics|INC118|Ransomware|5|2026-01-17|12|91000
+A043|Shahrul Nizam|Digital Forensics|INC119|Data Breach|4|2026-01-20|9|54000
+A044|Nabila Ishak|Malware Analysis|INC120|Trojan|3|2026-01-18|5|15000
